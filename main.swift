@@ -151,8 +151,8 @@ final class Remapper {
 final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     // macOS numbers buttons from 0: left, right, middle, side 1 (back), side 2 (forward).
     private let buttons: [(number: Int64, label: String, initial: String)] = [
-        (3, "Side button 1", "cmd+["),
-        (4, "Side button 2", "cmd+]"),
+        (4, "Side button 1", "cmd+["),
+        (3, "Side button 2", "cmd+]"),
     ]
     private let remapper = Remapper()
     private let menu = NSMenu()
